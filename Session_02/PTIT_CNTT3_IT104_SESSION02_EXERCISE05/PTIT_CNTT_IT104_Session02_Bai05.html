@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let phoneBooks = [];
+        function addContact(name, phone, email) {
+            phoneBooks.push({ name, phone, email });
+        }
+        function displayContacts() {
+            phoneBooks.forEach(contact => {
+                console.log(`Name: ${contact.name}, Phone: ${contact.phone}, Email: ${contact.email}`);
+            });
+        }
+        addContact("Tien", "0123456789", "afafwa@gmail.com");
+        displayContacts();
+
+    </script>
+</body>
+
+</html>

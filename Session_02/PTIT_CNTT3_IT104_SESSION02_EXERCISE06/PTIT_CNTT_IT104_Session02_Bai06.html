@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        function checkEndString(str, value) {
+            if (value.length > str.length) {
+                return false;
+            }
+
+            for (let i = 0; i < value.length; i++) {
+                if (str[str.length - value.length + i] !== value[i]) {
+                    return false;
+                }
+            }
+            return true;
+        }
+        
+        console.log(checkEndString("Hello, World!", "World!"));
+        console.log(checkEndString("Hello, World!", "Hello"));
+
+    </script>
+</body>
+
+</html>

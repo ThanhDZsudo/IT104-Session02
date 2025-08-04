@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        const user = {
+            name: "John",
+            age: 25,
+            location: {
+                city: "Ha Noi",
+                country: "Vietnam"
+            },
+            contact: {
+                email: "johnexample@gmail.com",
+                phone: "123-456-7890"
+            },
+            job: {
+                title: "Developer",
+                company: "Tech Corp"
+            }
+        }
+        function displayUserInfo(user) {
+            const { name, age, location, contact, job } = user;
+            const email = contact?.email ?? "unknown";
+            const phone = contact?.phone ?? "unknown";
+            const title = job?.title ?? "unknown";
+            const company = job?.company ?? "unknown";
+            return `${user.name} is ${user.age} years old, lives in ${user.location.city}, ${user.location.country}, work as ${title} at ${company}, and can be contacted via ${email} or ${phone}.`
+        }
+        console.log(displayUserInfo(user));
+
+    </script>
+</body>
+
+</html>
